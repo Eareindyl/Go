@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# No notebook for now
+notebooks/
+
+# Storage files
+.DS_Store
